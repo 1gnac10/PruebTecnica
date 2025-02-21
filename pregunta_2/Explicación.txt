@@ -1,0 +1,6 @@
+Kinesis Data Streams recibe datos de una fuente externa.
+Los datos se almacenan en S3 como respaldo y almacenamiento en bruto.
+AWS Glue o EMR procesan y transforman los datos desde S3.
+Los datos transformados se almacenan en Amazon Redshift para análisis.
+Amazon QuickSight consulta los datos en Redshift y los muestra en dashboards.
+AWS IAM gestiona el acceso seguro a cada servicio.

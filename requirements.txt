@@ -1,0 +1,3 @@
+PREGUNTA UNO -> 
+FastApi -> framework que permite crear Apis
+ - pip install fastapi uvicorn 
